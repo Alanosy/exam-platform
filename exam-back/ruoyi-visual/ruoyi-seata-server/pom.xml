@@ -34,7 +34,7 @@
         <logstash-logback-encoder.version>7.2</logstash-logback-encoder.version>
         <jedis.version>3.8.0</jedis.version>
         <jackson-mapper.version>1.9.13</jackson-mapper.version>
-        <kafka-clients.version>3.6.1</kafka-clients.version>
+        <kafka-clients.version>4.2.2</kafka-clients.version>
     </properties>
 
     <dependencyManagement>
